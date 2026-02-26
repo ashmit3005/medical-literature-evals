@@ -4,3 +4,15 @@ __pycache__/
 .DS_Store
 .ipynb_checkpoints/
 .env
+data/raw/
+data/literature/chroma_db/
+data/literature/fulltext/
+data/abstracts/faiss.index
+data/abstracts/full_docs/
+data/abstracts/embeddings.npy
+data/audit_trail.db
+models/
+*_executed.ipynb
+wandb/
+frontend/node_modules/
+frontend/dist/
